@@ -1,1 +1,1 @@
-Welcome to the TechLlama wiki!
+There is no wiki. The wiki is a lie.
